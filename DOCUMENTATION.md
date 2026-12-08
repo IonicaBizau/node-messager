@@ -2,7 +2,8 @@
 
 You can see below the API reference of this module.
 
-### `Server(path)`
+### `Server(path)` <sup><small><kbd>function</kbd></small></sup>
+
 Initializes the `Messager` server.
 
 #### Params
@@ -10,6 +11,7 @@ Initializes the `Messager` server.
 
 #### Return
 - **EventEmitter** An `EventEmitter` instance, extended with the following fields:
+
  - `server` (Server): The `Net.Server` instance.
  - `socket` (Socket): The server socket.
  - `path` (String): The normalized socket path.
@@ -20,13 +22,15 @@ Initializes the `Messager` server.
   - `_raw_data`: emitted when the socket receives data.
   - `error`: emitted when something wrong happens.
 
-### `close(callback)`
+### `close(callback)` <sup><small><kbd>function</kbd></small></sup>
+
 Closes the `Messager` server.
 
 #### Params
 - **Function** `callback`: The callback function.
 
-### `Client(path)`
+### `Client(path)` <sup><small><kbd>function</kbd></small></sup>
+
 Creates a `Messager` client instance.
 
 #### Params
@@ -34,6 +38,7 @@ Creates a `Messager` client instance.
 
 #### Return
 - **EventEmitter** An `EventEmitter` instance, extended with the following fields:
+
  - `socket` (Socket): The server socket.
  - `path` (String): The normalized socket path.
  - `send` (Function): Emit events and data to the server.
@@ -42,7 +47,8 @@ Creates a `Messager` client instance.
 
   - `error`: emitted when something wrong happens.
 
-### `send()`
+### `send()` <sup><small><kbd>function</kbd></small></sup>
+
 Emits a specified event (first argument) and data (the other arguments) to the server.
 
 Usage: `client.emit("myEvent", { some: "data" }, 42)`
